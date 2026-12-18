@@ -90,42 +90,42 @@ and assigns it to an available runway.
 Real-time aircraft movement, dynamic runway allocation,
 aircraft scheduling and operational monitoring.
 
-![Airport Dashboard](assets/screenshots/Screenshot%202026-12-18%20074917.webp)
+![Airport Dashboard](assets/screenshots/Screenshot%202026-12-18%20074917.png)
 
 ### 2. Dynamic Runway Management
 
 Runway maintenance and dynamic allocation of aircraft
 to available runways.
 
-![Runway Management](assets/screenshots/Screenshot%202026-12-18%20074944.webp)
+![Runway Management](assets/screenshots/Screenshot%202026-12-18%20074944.png)
 
 ### 3. Priority Queue and Max-Heap Visualization
 
 Visualization of aircraft priorities, with emergency
 aircraft positioned at the root of the max-heap.
 
-![Priority Queue](assets/screenshots/Screenshot%202026-12-18%20075249.webp)
+![Priority Queue](assets/screenshots/Screenshot%202026-12-18%20075249.png)
 
 ### 4. Hash Map and Aircraft Lookup
 
 Key-value representation of aircraft records managed
 using the C++ STL unordered_map.
 
-![Aircraft Lookup](assets/screenshots/Screenshot%202026-12-18%20075311.webp)
+![Aircraft Lookup](assets/screenshots/Screenshot%202026-12-18%20075311.png)
 
 ### 5. Simulation Analytics
 
 Live operational statistics, including aircraft throughput,
 emergencies handled, average waiting time and runway utilization.
 
-![Simulation Analytics](assets/screenshots/Screenshot%202026-12-18%20075321.webp)
+![Simulation Analytics](assets/screenshots/Screenshot%202026-12-18%20075321.png)
 
 ### 6. Graph-Based Navigation
 
 Weighted airport graph with highlighted aircraft routes
 calculated using Dijkstra's shortest-path algorithm.
 
-![Airport Graph](assets/screenshots/Screenshot%202026-12-18%20075330.webp)
+![Airport Graph](assets/screenshots/Screenshot%202026-12-18%20075330.png)
 
 ## Build and Run
 
